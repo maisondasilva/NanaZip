@@ -21,13 +21,11 @@
 
 ## 7-Zip ZS
 
-- NanaZip.Core: Commit c3a1dc5d257629e22f092cbd639263ea69f6a680 after
+- NanaZip.Core: Commit a175620f612cd579523399851615642a2aa9dc2e after
   v26.02-v1.5.7-R2. The following files incorporate changes from 7-Zip ZS:
   - `Extensions\ZSCodecs\LzHandler.cpp`
   - `Extensions\ZSCodecs\ZstdDecoder.cpp`
   - `Extensions\ZSCodecs\ZstdDecoder.h`
-  - `Extensions\ZSCodecs\ZstdEncoder.cpp`
-  - `Extensions\ZSCodecs\ZstdEncoder.hpp`
   - `Extensions\ZSCodecs\ZstdHandler.cpp`
   - `Extensions\ZSCodecs\ZstdRegister.cpp`
   - `SevenZip\CPP\7zip\Archive\Nsis\NsisDecode.cpp`
@@ -39,7 +37,7 @@
   - `SevenZip\CPP\7zip\Archive\Zip\ZipHeader.h`
   - `SevenZip\CPP\7zip\Archive\Zip\ZipUpdate.cpp`
   - `SevenZip\CPP\7zip\Archive\SquashfsHandler.cpp`
-- NanaZip.ZS.Codecs: Commit c3a1dc5d257629e22f092cbd639263ea69f6a680 after
+- NanaZip.ZS.Codecs: Commit a175620f612cd579523399851615642a2aa9dc2e after
   v26.02-v1.5.7-R2.
 
 ## BLAKE3
@@ -66,14 +64,9 @@
 
 - NanaZip.ZS.Codecs: 2.6.0
 
-## LittleFS
-
-- NanaZip.Codecs: 2.10.2 with actually has not been integrated yet.
-
 ## Lizard
 
-- NanaZip.ZS.Codecs: Commit d3becc7e80d3eb01147c2f63bed2e23fac533f19 after v2.1
-  with current used 7-Zip ZS modifications.
+- NanaZip.ZS.Codecs: v2.2 with current used 7-Zip ZS modifications.
 
 ## LZ4
 
@@ -85,15 +78,15 @@
 
 ## RHash
 
-- NanaZip.Codecs: Commit 0517ba2ed33de0afc2d999b3353287dce3b4611c after v1.4.6.
+- NanaZip.Codecs: v1.4.7
 
 ## xxHash
 
-- NanaZip.Codecs: 0.8.4
+- NanaZip.Codecs: v0.8.4
 
 ## Zstandard
 
-- NanaZip.Codecs: 1.5.7
+- NanaZip.Codecs: v1.6.0
 
 ## ZSTDMT
 

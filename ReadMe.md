@@ -120,14 +120,23 @@ Kenji Mouri
   - XChaCha20+AES+AEGIS (Decoder & Encoder, inherited from 7-Zip ZS)
   - NSIS (Decoder's NSIS script decompiling support, inherited from 7-Zip NSIS)
   - UFS/UFS2 file system image (Archiver, read-only, both big and little endian)
-  - .NET Single File Application bundle (Archiver, read-only, extracting
-    compressed files in the bundle are not supported)
+  - .NET Single File Application bundle (Archiver, read-only)
   - Electron Archive (asar) (Archiver, read-only)
   - ROMFS file system image (Archiver, read-only)
-  - ZealFS file system image (Archiver, read-only)
+  - ZealFS v1/v2 file system image (Archiver, read-only)
   - WebAssembly (WASM) binary file (Archiver, read-only)
-  - littlefs file system image (**Work In Progress**) (Archiver, only block
-    information can acquired)
+  - littlefs v1/v2 file system image (Archiver, read-only)
+  - exFAT file system image (Archiver, read-only)
+  - ZFS file system image (Archiver, read-only)
+  - Windows Storage Spaces pool image (Archiver, read-only)
+  - Windows Overlay Filter (WOF) compressed data stream (Archiver, read-only)
+  - New Executable (NE) file (Archiver, read-only)
+  - Linear Executable (LE) file (Archiver, read-only)
+  - Package Resource Index (PRI) file (Archiver, read-only)
+  - SafeTensors file (Archiver, read-only)
+  - GGUF file (Archiver, read-only)
+  - Windows Side-by-Side (SxS) compressed file (Archiver, read-only)
+  - Windows Registry Hive file (Archiver, read-only)
 - Provide additional security mitigations.
   - Enable Control Flow Guard (CFG) to all target binaries for mitigating ROP
     attacks.
